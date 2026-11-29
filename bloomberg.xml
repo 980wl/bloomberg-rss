@@ -5,7 +5,7 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 29 Nov 2026 18:06:05 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 18:16:00 +0000</lastBuildDate>
 <item>
 <title>Xi’s Politburo Purge in China Is More Than Political</title>
 <description>习近平对中国政治局的清洗不仅仅是政治性的</description>
@@ -21,6 +21,14 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress</guid>
 <pubDate>Sun, 29 Nov 2026 18:00:00 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>黄仁勋的 Nvidia 复出之旅将他带到了充满敌意的国会</b></p><p>Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress</p>]]></content:encoded>
+</item>
+<item>
+<title>Holiday Box Office, Leadership In Time of AI</title>
+<description>假日票房，人工智能时代的领导者</description>
+<link>https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video</guid>
+<pubDate>Sun, 29 Nov 2026 17:36:43 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>假日票房，人工智能时代的领导者</b></p><p>Holiday Box Office, Leadership In Time of AI</p>]]></content:encoded>
 </item>
 <item>
 <title>Jensen Huang Faces Congress, US to Tighten Export Controls, More</title>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/newsletters/2026-11-26/india-bonds-pakistan-options-signal-market-deepening</guid>
 <pubDate>Thu, 26 Nov 2026 09:15:01 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>印度债券、巴基斯坦期权预示市场深化</b></p><p>India Bonds, Pakistan Options Signal Market Deepening</p>]]></content:encoded>
-</item>
-<item>
-<title>Marc Levinson on How UPS Created Modern Logistics</title>
-<description>Marc Levinson 讲述 UPS 如何创建现代物流</description>
-<link>https://www.bloomberg.com/news/videos/2026-11-26/marc-levinson-on-how-ups-created-modern-logistics-video</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-11-26/marc-levinson-on-how-ups-created-modern-logistics-video</guid>
-<pubDate>Thu, 26 Nov 2026 09:12:58 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>Marc Levinson 讲述 UPS 如何创建现代物流</b></p><p>Marc Levinson on How UPS Created Modern Logistics</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
