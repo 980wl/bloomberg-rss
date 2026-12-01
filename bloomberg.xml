@@ -5,7 +5,7 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 01 Dec 2026 00:13:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:23:49 +0000</lastBuildDate>
 <item>
 <title>Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery</title>
 <description>由于加息押注抵消了股市驱动的复苏，黄金保持下跌</description>
@@ -15,12 +15,12 @@
 <content:encoded><![CDATA[<p><b>由于加息押注抵消了股市驱动的复苏，黄金保持下跌</b></p><p>Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery</p>]]></content:encoded>
 </item>
 <item>
-<title>South Korea Exports Extend Robust Growth Despite AI Market Rout</title>
+<title>S. Korea Exports Extend Robust Growth Despite AI Market Rout</title>
 <description>尽管人工智能市场溃败，韩国出口仍保持强劲增长</description>
 <link>https://www.bloomberg.com/news/articles/2026-12-01/south-korea-exports-extend-robust-growth-despite-ai-market-rout</link>
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-01/south-korea-exports-extend-robust-growth-despite-ai-market-rout</guid>
 <pubDate>Tue, 01 Dec 2026 00:02:08 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>尽管人工智能市场溃败，韩国出口仍保持强劲增长</b></p><p>South Korea Exports Extend Robust Growth Despite AI Market Rout</p>]]></content:encoded>
+<content:encoded><![CDATA[<p><b>尽管人工智能市场溃败，韩国出口仍保持强劲增长</b></p><p>S. Korea Exports Extend Robust Growth Despite AI Market Rout</p>]]></content:encoded>
 </item>
 <item>
 <title>Food Sends UK Shop Price Inflation to 33-Month High, BRC Says</title>
@@ -77,6 +77,14 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems</guid>
 <pubDate>Mon, 30 Nov 2026 23:54:36 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>Anthropic 表示密码学研究结果不会威胁系统</b></p><p>Anthropic Says Cryptography Findings Don’t Threaten Systems</p>]]></content:encoded>
+</item>
+<item>
+<title>Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks</title>
+<description>穆迪认为 1 万亿美元的人工智能支出激增将增加贷款人的风险</description>
+<link>https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks</guid>
+<pubDate>Mon, 30 Nov 2026 23:52:42 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>穆迪认为 1 万亿美元的人工智能支出激增将增加贷款人的风险</b></p><p>Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks</p>]]></content:encoded>
 </item>
 <item>
 <title>Rep. Ivey: Huang Shouldn't Have Been Reinstated at Nvidia</title>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/opinion/newsletters/2026-11-27/nvidia-s-scandal-is-splintering-into-multiple-global-plotlines</guid>
 <pubDate>Fri, 27 Nov 2026 16:00:01 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>英伟达的丑闻正在分裂成多个全球情节</b></p><p>Nvidia’s Scandal Is Splintering Into Multiple Global Plotlines</p>]]></content:encoded>
-</item>
-<item>
-<title>Anterix Could Be SpaceX’s Next Deal for Mobile Network Access</title>
-<description>Anterix 可能是 SpaceX 的下一个移动网络接入交易</description>
-<link>https://www.bloomberg.com/news/articles/2026-11-27/anterix-could-be-spacex-s-next-deal-for-mobile-network-access</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-27/anterix-could-be-spacex-s-next-deal-for-mobile-network-access</guid>
-<pubDate>Fri, 27 Nov 2026 15:58:46 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>Anterix 可能是 SpaceX 的下一个移动网络接入交易</b></p><p>Anterix Could Be SpaceX’s Next Deal for Mobile Network Access</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
