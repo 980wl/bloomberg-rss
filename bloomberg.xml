@@ -5,7 +5,7 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 01 Dec 2026 00:23:49 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:33:50 +0000</lastBuildDate>
 <item>
 <title>Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery</title>
 <description>由于加息押注抵消了股市驱动的复苏，黄金保持下跌</description>
@@ -37,6 +37,14 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-01/uk-minister-s-trip-to-china-hong-kong-risks-friction-with-eu</guid>
 <pubDate>Tue, 01 Dec 2026 00:01:00 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>英国大臣访华、香港面临与欧盟发生摩擦的风险</b></p><p>UK Minister’s Trip to China, Hong Kong Risks Friction With EU</p>]]></content:encoded>
+</item>
+<item>
+<title>Nvidia's Huang to Face Congress This Week</title>
+<description>英伟达黄仁勋本周将面对国会</description>
+<link>https://www.bloomberg.com/news/videos/2026-11-30/balance-of-power-late-edition-11-30-2026-video</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-11-30/balance-of-power-late-edition-11-30-2026-video</guid>
+<pubDate>Mon, 30 Nov 2026 23:59:38 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>英伟达黄仁勋本周将面对国会</b></p><p>Nvidia's Huang to Face Congress This Week</p>]]></content:encoded>
 </item>
 <item>
 <title>Stock Rescue Efforts in Asia Face Questions Over Staying Power</title>
@@ -71,12 +79,12 @@
 <content:encoded><![CDATA[<p><b>新加坡建屋发展局将优先为大家庭提供扩建公寓</b></p><p>Singapore’s HDB to Prioritize Expanded Flats for Large Families</p>]]></content:encoded>
 </item>
 <item>
-<title>Anthropic Says Cryptography Findings Don’t Threaten Systems</title>
+<title>Anthropic Says Cryptography Findings Pose No Imminent Threat</title>
 <description>Anthropic 表示密码学研究结果不会威胁系统</description>
 <link>https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems</link>
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems</guid>
 <pubDate>Mon, 30 Nov 2026 23:54:36 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>Anthropic 表示密码学研究结果不会威胁系统</b></p><p>Anthropic Says Cryptography Findings Don’t Threaten Systems</p>]]></content:encoded>
+<content:encoded><![CDATA[<p><b>Anthropic 表示密码学研究结果不会威胁系统</b></p><p>Anthropic Says Cryptography Findings Pose No Imminent Threat</p>]]></content:encoded>
 </item>
 <item>
 <title>Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks</title>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/newsletters/2026-11-27/us-chip-curbs-put-billions-in-asian-data-center-loans-under-scrutiny</guid>
 <pubDate>Fri, 27 Nov 2026 16:00:02 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>美国芯片限制令亚洲数据中心数十亿美元贷款受到审查</b></p><p>US chip curbs put billions in Asian data center loans under scrutiny</p>]]></content:encoded>
-</item>
-<item>
-<title>Nvidia’s Scandal Is Splintering Into Multiple Global Plotlines</title>
-<description>英伟达的丑闻正在分裂成多个全球情节</description>
-<link>https://www.bloomberg.com/opinion/newsletters/2026-11-27/nvidia-s-scandal-is-splintering-into-multiple-global-plotlines</link>
-<guid isPermaLink="true">https://www.bloomberg.com/opinion/newsletters/2026-11-27/nvidia-s-scandal-is-splintering-into-multiple-global-plotlines</guid>
-<pubDate>Fri, 27 Nov 2026 16:00:01 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>英伟达的丑闻正在分裂成多个全球情节</b></p><p>Nvidia’s Scandal Is Splintering Into Multiple Global Plotlines</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
