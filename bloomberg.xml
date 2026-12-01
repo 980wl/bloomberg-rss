@@ -5,7 +5,7 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 01 Dec 2026 18:06:01 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 18:15:59 +0000</lastBuildDate>
 <item>
 <title>The Buldak Noodle Boom Is Losing Some of Its Spice</title>
 <description>布尔达克面条热潮正在失去一些香料</description>
@@ -29,6 +29,14 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-01/tdk-s-635-million-ai-bet-video</guid>
 <pubDate>Tue, 01 Dec 2026 17:57:29 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>TDK 6.35 亿美元的 AI 赌注</b></p><p>TDK’s $635 Million AI Bet</p>]]></content:encoded>
+</item>
+<item>
+<title>Lula’s Finance Chief Woos Markets With Fiscal Discipline Pledge</title>
+<description>卢拉的财务主管以财政纪律承诺吸引市场</description>
+<link>https://www.bloomberg.com/news/articles/2026-12-01/lula-s-finance-chief-woos-markets-with-fiscal-discipline-pledge</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-01/lula-s-finance-chief-woos-markets-with-fiscal-discipline-pledge</guid>
+<pubDate>Tue, 01 Dec 2026 17:57:00 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>卢拉的财务主管以财政纪律承诺吸引市场</b></p><p>Lula’s Finance Chief Woos Markets With Fiscal Discipline Pledge</p>]]></content:encoded>
 </item>
 <item>
 <title>Houlihan Investigates Head of Special Situations in Middle East</title>
@@ -2559,12 +2567,12 @@
 <content:encoded><![CDATA[<p><b>新加坡建屋发展局将优先为大家庭提供扩建公寓</b></p><p>Singapore Tightens Rules For Jumbo Public Flats After Uproar</p>]]></content:encoded>
 </item>
 <item>
-<title>Anthropic Finds Cryptography Flaws, Says No Immediate Threat</title>
+<title>Anthropic Finds Encryption Flaws Though No Immediate Threat</title>
 <description>Anthropic 表示密码学研究结果不会威胁系统</description>
 <link>https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems</link>
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems</guid>
 <pubDate>Mon, 30 Nov 2026 23:54:36 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>Anthropic 表示密码学研究结果不会威胁系统</b></p><p>Anthropic Finds Cryptography Flaws, Says No Immediate Threat</p>]]></content:encoded>
+<content:encoded><![CDATA[<p><b>Anthropic 表示密码学研究结果不会威胁系统</b></p><p>Anthropic Finds Encryption Flaws Though No Immediate Threat</p>]]></content:encoded>
 </item>
 <item>
 <title>Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks</title>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-11-30/louis-vincent-gave-on-a-new-state-of-us-china-relations-video</guid>
 <pubDate>Mon, 30 Nov 2026 09:13:46 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>路易斯-文森特谈美中关系新形势</b></p><p>Louis-Vincent Gave on the New State of US-China Relations</p>]]></content:encoded>
-</item>
-<item>
-<title>Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike</title>
-<description>印度央行加息幅度加大，印度债券收益率飙升</description>
-<link>https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike</guid>
-<pubDate>Mon, 30 Nov 2026 09:13:22 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>印度央行加息幅度加大，印度债券收益率飙升</b></p><p>Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
