@@ -5,7 +5,7 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 09:36:06 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 09:46:07 +0000</lastBuildDate>
 <item>
 <title>Major Tech Firms Back US Call For Encryption Overhaul</title>
 <description>主要科技公司支持美国对加密改革的呼吁</description>
@@ -29,6 +29,14 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-03/nobel-peace-prize-head-to-change-as-norway-lawmakers-intervene</guid>
 <pubDate>Thu, 03 Dec 2026 09:25:00 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>挪威立法者介入，诺​​贝尔和平奖将发生变化</b></p><p>Nobel Peace Prize Head to Change as Norway Lawmakers Intervene</p>]]></content:encoded>
+</item>
+<item>
+<title>Ezra Klein on Bottlenecks and the AI Boom</title>
+<description>埃兹拉·克莱恩谈瓶颈与人工智能热潮</description>
+<link>https://www.bloomberg.com/news/videos/2026-12-03/ezra-klein-on-bottlenecks-and-the-ai-boom-video</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-03/ezra-klein-on-bottlenecks-and-the-ai-boom-video</guid>
+<pubDate>Thu, 03 Dec 2026 09:12:31 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>埃兹拉·克莱恩谈瓶颈与人工智能热潮</b></p><p>Ezra Klein on Bottlenecks and the AI Boom</p>]]></content:encoded>
 </item>
 <item>
 <title>Ukraine Civilian Toll Rises as Russia Increases Strikes on Kyiv</title>
@@ -455,12 +463,12 @@
 <content:encoded><![CDATA[<p><b>2PointZero、高盛谈跨境并购</b></p><p>2PointZero, Goldman Sachs on Cross-Border M&amp;A</p>]]></content:encoded>
 </item>
 <item>
-<title>Bitcoin Falls Below $56,000 as Crypto Remains Under Pressure</title>
+<title>Bitcoin Hits Two-Year Low on AI Cryptography Security Fears</title>
 <description>由于加密货币仍然面临压力，比特币跌向 56,000 美元</description>
 <link>https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-falls-toward-56-000-as-crypto-remains-under-pressure</link>
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-falls-toward-56-000-as-crypto-remains-under-pressure</guid>
 <pubDate>Thu, 03 Dec 2026 06:45:16 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>由于加密货币仍然面临压力，比特币跌向 56,000 美元</b></p><p>Bitcoin Falls Below $56,000 as Crypto Remains Under Pressure</p>]]></content:encoded>
+<content:encoded><![CDATA[<p><b>由于加密货币仍然面临压力，比特币跌向 56,000 美元</b></p><p>Bitcoin Hits Two-Year Low on AI Cryptography Security Fears</p>]]></content:encoded>
 </item>
 <item>
 <title>Ferres: UAE Financial Zones Move to Closer Integration</title>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-02/myr-usd-malaysian-ringgit-drops-to-one-year-low-on-chip-curbs-outflows</guid>
 <pubDate>Wed, 02 Dec 2026 02:16:49 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>马来西亚令吉/美元：因芯片限制和资金外流，马来西亚林吉特跌至一年低点</b></p><p>MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows</p>]]></content:encoded>
-</item>
-<item>
-<title>S. Korea Passes Record $622 Billion Budget, Cuts Bond Sales</title>
-<description>韩国将增加创纪录的预算，并因芯片繁荣而削减债券销售</description>
-<link>https://www.bloomberg.com/news/articles/2026-12-02/south-korea-to-boost-record-budget-cut-bond-sales-on-chip-boom</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-02/south-korea-to-boost-record-budget-cut-bond-sales-on-chip-boom</guid>
-<pubDate>Wed, 02 Dec 2026 02:13:34 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>韩国将增加创纪录的预算，并因芯片繁荣而削减债券销售</b></p><p>S. Korea Passes Record $622 Billion Budget, Cuts Bond Sales</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
