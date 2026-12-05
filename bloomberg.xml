@@ -5,7 +5,15 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 05 Dec 2026 08:06:13 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 08:26:03 +0000</lastBuildDate>
+<item>
+<title>Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand</title>
+<description>鸿海报告称，人工智能需求持续增长，收入增长 49%</description>
+<link>https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand</guid>
+<pubDate>Sat, 05 Dec 2026 08:06:08 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>鸿海报告称，人工智能需求持续增长，收入增长 49%</b></p><p>Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand</p>]]></content:encoded>
+</item>
 <item>
 <title>Nvidia Flags Taiwan Chip Shipments in US Compliance Review</title>
 <description>英伟达在美国合规审查中标记台湾芯片出货量</description>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-03/trump-says-nvidia-investigation-should-end-if-nothing-is-found</guid>
 <pubDate>Thu, 03 Dec 2026 16:59:41 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>特朗普表示，如果“什么也没发现”，英伟达的调查就应该结束</b></p><p>Trump Pushes Congress to End Nvidia Probe as Huang Testifies</p>]]></content:encoded>
-</item>
-<item>
-<title>Cyber Stocks Soar as Encryption Fears Sink Crypto, Bank Shares</title>
-<description>网络安全股飙升，加密货币与银行股因加密担忧而下挫</description>
-<link>https://www.bloomberg.com/news/articles/2026-12-03/cyber-stocks-soar-as-encryption-fears-sink-crypto-bank-shares</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-03/cyber-stocks-soar-as-encryption-fears-sink-crypto-bank-shares</guid>
-<pubDate>Thu, 03 Dec 2026 16:57:04 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>网络安全股飙升，加密货币与银行股因加密担忧而下挫</b></p><p>Cyber Stocks Soar as Encryption Fears Sink Crypto, Bank Shares</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
