@@ -5,7 +5,7 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 06 Dec 2026 22:26:04 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 22:46:05 +0000</lastBuildDate>
 <item>
 <title>RBA, Property Market, Shark Attack, Possible Ebola Case: Australia Briefing</title>
 <description>澳洲联储、房地产市场、鲨鱼袭击、可能的埃博拉病例：澳大利亚简报</description>
@@ -13,6 +13,14 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/newsletters/2026-12-06/rba-property-market-shark-attack-possible-ebola-case-australia-briefing</guid>
 <pubDate>Sun, 06 Dec 2026 22:13:28 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>澳洲联储、房地产市场、鲨鱼袭击、可能的埃博拉病例：澳大利亚简报</b></p><p>RBA, Property Market, Shark Attack, Possible Ebola Case: Australia Briefing</p>]]></content:encoded>
+</item>
+<item>
+<title>Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap</title>
+<description>亚洲股市可能因人工智能担忧而跟随美国股市走低：市场总结</description>
+<link>https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap</guid>
+<pubDate>Sun, 06 Dec 2026 22:12:43 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>亚洲股市可能因人工智能担忧而跟随美国股市走低：市场总结</b></p><p>Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap</p>]]></content:encoded>
 </item>
 <item>
 <title>Eisenkot Secures Coalition, Friendly Fire Downs F-16, More</title>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review</guid>
 <pubDate>Fri, 04 Dec 2026 01:22:48 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>Anthropic 将加入纳斯达克 100 指数年度审核</b></p><p>Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying</p>]]></content:encoded>
-</item>
-<item>
-<title>Inside China’s AI Love Doll Factories</title>
-<description>中国人工智能娃娃工厂内部</description>
-<link>https://www.bloomberg.com/news/videos/2026-12-04/inside-china-s-ai-love-doll-factories-video</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-04/inside-china-s-ai-love-doll-factories-video</guid>
-<pubDate>Fri, 04 Dec 2026 01:01:03 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>中国人工智能娃娃工厂内部</b></p><p>Inside China’s AI Love Doll Factories</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
