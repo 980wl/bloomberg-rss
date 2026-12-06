@@ -5,7 +5,15 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 06 Dec 2026 01:46:04 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 01:56:00 +0000</lastBuildDate>
+<item>
+<title>Shark Attack Kills Australian Surfer on New South Wales Beach</title>
+<description>澳大利亚冲浪者在新南威尔士州海滩遭鲨鱼袭击身亡</description>
+<link>https://www.bloomberg.com/news/articles/2026-12-06/shark-attack-kills-australian-surfer-on-new-south-wales-beach</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-06/shark-attack-kills-australian-surfer-on-new-south-wales-beach</guid>
+<pubDate>Sun, 06 Dec 2026 01:35:32 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>澳大利亚冲浪者在新南威尔士州海滩遭鲨鱼袭击身亡</b></p><p>Shark Attack Kills Australian Surfer on New South Wales Beach</p>]]></content:encoded>
+</item>
 <item>
 <title>Hasan Executed by Firing Squad, A.I. Firms Seek More Security</title>
 <description>哈桑被 A.I. 行刑队处决公司寻求更多安全</description>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-03/senator-warren-says-nvidia-s-huang-has-no-credibility-video</guid>
 <pubDate>Thu, 03 Dec 2026 20:14:30 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>沃伦参议员称 Nvidia 的黄没有可信度</b></p><p>Senator Warren Says Nvidia's Huang Has No Credibility</p>]]></content:encoded>
-</item>
-<item>
-<title>Bitcoin Hits Two-Year Low on AI, Quantum Concerns</title>
-<description>人工智能和量子担忧导致比特币跌至两年低点</description>
-<link>https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-ai-quantum-concerns-video</guid>
-<pubDate>Thu, 03 Dec 2026 20:13:31 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>人工智能和量子担忧导致比特币跌至两年低点</b></p><p>Bitcoin Hits Two-Year Low on AI, Quantum Concerns</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
