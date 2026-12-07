@@ -5,7 +5,7 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 07 Dec 2026 20:26:05 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 20:46:04 +0000</lastBuildDate>
 <item>
 <title>Balance of Power: Nvidia Crisis Deepens for Huang (Podcast)</title>
 <description>权力平衡：黄仁勋的 Nvidia 危机加深（播客）</description>
@@ -37,6 +37,14 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/newsletters/2026-12-07/why-the-trump-trade-is-fading</guid>
 <pubDate>Mon, 07 Dec 2026 20:15:22 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>为什么“特朗普贸易”正在消退</b></p><p>Why the ‘Trump Trade’ Is Fading</p>]]></content:encoded>
+</item>
+<item>
+<title>Nvidia Crisis Deepens for Huang</title>
+<description>黄仁勋的 Nvidia 危机加深</description>
+<link>https://www.bloomberg.com/news/videos/2026-12-07/balance-of-power-early-edition-12-7-2026-video</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-07/balance-of-power-early-edition-12-7-2026-video</guid>
+<pubDate>Mon, 07 Dec 2026 20:11:52 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>黄仁勋的 Nvidia 危机加深</b></p><p>Nvidia Crisis Deepens for Huang</p>]]></content:encoded>
 </item>
 <item>
 <title>Data Center Fears Spur Cut to Neocloud Spending Outlook</title>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom</guid>
 <pubDate>Fri, 04 Dec 2026 21:40:39 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>加密货币的废墟中，对华尔街科技繁荣的警告</b></p><p>In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom</p>]]></content:encoded>
-</item>
-<item>
-<title>Gary Vaynerchuk on His Latest Investment</title>
-<description>加里·维纳查克 (Gary Vaynerchuck) 谈他的最新投资</description>
-<link>https://www.bloomberg.com/news/videos/2026-12-04/gary-vaynerchuck-on-his-latest-investment-video</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-04/gary-vaynerchuck-on-his-latest-investment-video</guid>
-<pubDate>Fri, 04 Dec 2026 21:39:43 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>加里·维纳查克 (Gary Vaynerchuck) 谈他的最新投资</b></p><p>Gary Vaynerchuk on His Latest Investment</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
