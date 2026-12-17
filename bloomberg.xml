@@ -5,7 +5,7 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 01:26:05 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 01:46:04 +0000</lastBuildDate>
 <item>
 <title>Bloomberg Australia: A Conversation With Jim Chalmers (Podcast)</title>
 <description>彭博澳大利亚：与吉姆·查默斯的对话（播客）</description>
@@ -31,6 +31,14 @@
 <content:encoded><![CDATA[<p><b>卢特尼克将面临参议院的棘手问题、人工智能乐观情绪增强等</b></p><p>Lutnick to Face Tough Senate Questions, AI Optimism Builds, More</p>]]></content:encoded>
 </item>
 <item>
+<title>Brazil Backs Bank Access Bill Despite Warnings It May Aid Crime</title>
+<description>巴西支持银行准入法案，尽管有警告称该法案可能助长犯罪</description>
+<link>https://www.bloomberg.com/news/articles/2026-12-17/brazil-backs-bank-access-bill-despite-warnings-it-may-aid-crime</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-17/brazil-backs-bank-access-bill-despite-warnings-it-may-aid-crime</guid>
+<pubDate>Thu, 17 Dec 2026 01:04:13 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>巴西支持银行准入法案，尽管有警告称该法案可能助长犯罪</b></p><p>Brazil Backs Bank Access Bill Despite Warnings It May Aid Crime</p>]]></content:encoded>
+</item>
+<item>
 <title>How Japan Plans to Unlock Investment With a Bigger Corporate Bond Market</title>
 <description>日本计划如何通过更大的公司债券市场释放投资</description>
 <link>https://www.bloomberg.com/news/articles/2026-12-17/how-japan-plans-to-unlock-investment-with-a-bigger-corporate-bond-market</link>
@@ -53,6 +61,14 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-17/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test</guid>
 <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>印度科技公司自 2000 年以来在亚洲的最大领先优势面临埃森哲考验</b></p><p>India Tech’s Widest Lead in Asia Since 2000 Faces Accenture Test</p>]]></content:encoded>
+</item>
+<item>
+<title>US Policy on Chip Exports, Taiwan Unchanged, Official Says</title>
+<description>官员称美国芯片出口台湾政策不变</description>
+<link>https://www.bloomberg.com/news/articles/2026-12-17/us-policy-on-chip-exports-taiwan-unchanged-official-says</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-17/us-policy-on-chip-exports-taiwan-unchanged-official-says</guid>
+<pubDate>Thu, 17 Dec 2026 00:54:40 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>官员称美国芯片出口台湾政策不变</b></p><p>US Policy on Chip Exports, Taiwan Unchanged, Official Says</p>]]></content:encoded>
 </item>
 <item>
 <title>Lutnick Strikes Combative Tone Ahead of Hearing on Nvidia Chips</title>
@@ -4789,22 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/newsletters/2026-12-15/next-year-s-g20-could-be-andy-burnham-s-window-of-ai-opportunity</guid>
 <pubDate>Tue, 15 Dec 2026 17:13:17 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>明年的 G20 可能是 Andy Burnham 的人工智能机遇之窗</b></p><p>Next Year’s G20 Could Be Andy Burnham’s Window of AI Opportunity</p>]]></content:encoded>
-</item>
-<item>
-<title>Companies to Translate AI Usage into Value in Phase 3 of Buildout, Says Rachel Aguirre</title>
-<description>雷切尔·阿吉雷 (Rachel Aguirre) 表示，公司将在扩建的第三阶段将人工智能的使用转化为价值</description>
-<link>https://www.bloomberg.com/news/videos/2026-12-15/ai-usage-to-value-in-phase-3-of-buildout-says-aguirre-video</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-15/ai-usage-to-value-in-phase-3-of-buildout-says-aguirre-video</guid>
-<pubDate>Tue, 15 Dec 2026 17:08:17 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>雷切尔·阿吉雷 (Rachel Aguirre) 表示，公司将在扩建的第三阶段将人工智能的使用转化为价值</b></p><p>Companies to Translate AI Usage into Value in Phase 3 of Buildout, Says Rachel Aguirre</p>]]></content:encoded>
-</item>
-<item>
-<title>Icahn Enterprises Downgraded by Moody’s On ‘Key Person Risk’</title>
-<description>穆迪因“关键人物风险”下调伊坎企业评级</description>
-<link>https://www.bloomberg.com/news/articles/2026-12-15/icahn-enterprises-downgraded-by-moody-s-on-key-person-risk</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-15/icahn-enterprises-downgraded-by-moody-s-on-key-person-risk</guid>
-<pubDate>Tue, 15 Dec 2026 17:06:16 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>穆迪因“关键人物风险”下调伊坎企业评级</b></p><p>Icahn Enterprises Downgraded by Moody’s On ‘Key Person Risk’</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
