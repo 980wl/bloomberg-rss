@@ -5,7 +5,15 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 03:05:59 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 03:26:01 +0000</lastBuildDate>
+<item>
+<title>New Zealand Fires Raze Homes, Displace Hundreds in South Island</title>
+<description>新西兰南岛大火烧毁房屋，数百人流离失所</description>
+<link>https://www.bloomberg.com/news/articles/2026-12-26/new-zealand-fires-raze-homes-displace-hundreds-in-south-island</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-26/new-zealand-fires-raze-homes-displace-hundreds-in-south-island</guid>
+<pubDate>Sat, 26 Dec 2026 02:16:07 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>新西兰南岛大火烧毁房屋，数百人流离失所</b></p><p>New Zealand Fires Raze Homes, Displace Hundreds in South Island</p>]]></content:encoded>
+</item>
 <item>
 <title>Kyiv Comes Under Ballistic Missile Attack After Christmas Truce</title>
 <description>圣诞节休战后基辅遭受弹道导弹袭击</description>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/videos/2026-12-22/tesla-crash-points-to-autopilot-danger-around-semis-video</guid>
 <pubDate>Tue, 22 Dec 2026 20:57:47 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>特斯拉的另一起致命事故表明半自动驾驶仪存在危险</b></p><p>Another Fatal Tesla Crash Points To Autopilot Danger Around Semis</p>]]></content:encoded>
-</item>
-<item>
-<title>Bitcoin Surges After Anthropic Research on Quantum Threat</title>
-<description>在Anthropic发布关于量子威胁的研究后，比特币反弹</description>
-<link>https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github</guid>
-<pubDate>Tue, 22 Dec 2026 20:56:21 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>在Anthropic发布关于量子威胁的研究后，比特币反弹</b></p><p>Bitcoin Surges After Anthropic Research on Quantum Threat</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
