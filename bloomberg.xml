@@ -5,7 +5,7 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 20:26:04 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 20:46:07 +0000</lastBuildDate>
 <item>
 <title>Hacker steals Gemini AI code, alarming security experts</title>
 <description>黑客窃取 Gemini AI 代码，惊动安全专家</description>
@@ -53,6 +53,14 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/audio/2026-12-30/bloomberg-talks-eric-rosengren-podcast</guid>
 <pubDate>Wed, 30 Dec 2026 20:01:56 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>Bloomberg Talks: Eric Rosengren (Podcast)</b></p><p>Bloomberg Talks: Eric Rosengren (Podcast)</p>]]></content:encoded>
+</item>
+<item>
+<title>Protein Craze Pumps Up Demand for a Once-Humble Dairy Product</title>
+<description>蛋白质热潮刺激了对曾经不起眼的乳制品的需求</description>
+<link>https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product</guid>
+<pubDate>Wed, 30 Dec 2026 20:00:00 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>蛋白质热潮刺激了对曾经不起眼的乳制品的需求</b></p><p>Protein Craze Pumps Up Demand for a Once-Humble Dairy Product</p>]]></content:encoded>
 </item>
 <item>
 <title>Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says</title>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027</guid>
 <pubDate>Sun, 27 Dec 2026 23:44:26 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>政策支持、收益率宽松将在2027年再次提振日本股市</b></p><p>Policy Support, Easing Yields to Lift Japan Stocks Again in 2027</p>]]></content:encoded>
-</item>
-<item>
-<title>Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs</title>
-<description>日本 SBI 在 IPO 数量上超越华尔街巨头，跃居第二位</description>
-<link>https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos</guid>
-<pubDate>Sun, 27 Dec 2026 23:27:04 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>日本 SBI 在 IPO 数量上超越华尔街巨头，跃居第二位</b></p><p>Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
