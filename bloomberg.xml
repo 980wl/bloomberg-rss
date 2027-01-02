@@ -5,7 +5,7 @@
 <link>https://www.bloomberg.com/latest</link>
 <description>Bloomberg latest headlines with English titles and Chinese translations.</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 02 Jan 2027 00:06:03 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 00:26:04 +0000</lastBuildDate>
 <item>
 <title>US, Israel Launch Strikes Against Iran, More</title>
 <description>美国、以色列对伊朗发动袭击等</description>
@@ -13,6 +13,14 @@
 <guid isPermaLink="true">https://www.bloomberg.com/news/audio/2027-01-02/us-israel-launch-strikes-against-iran-more</guid>
 <pubDate>Sat, 02 Jan 2027 00:03:24 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>美国、以色列对伊朗发动袭击等</b></p><p>US, Israel Launch Strikes Against Iran, More</p>]]></content:encoded>
+</item>
+<item>
+<title>French Storm Cuts Power to 550,000 Homes, Disrupts Travel</title>
+<description>法国风暴导致55万户家庭断电并扰乱出行</description>
+<link>https://www.bloomberg.com/news/articles/2027-01-01/french-storm-cuts-power-to-550-000-homes-disrupts-travel</link>
+<guid isPermaLink="true">https://www.bloomberg.com/news/articles/2027-01-01/french-storm-cuts-power-to-550-000-homes-disrupts-travel</guid>
+<pubDate>Fri, 01 Jan 2027 23:48:53 GMT</pubDate>
+<content:encoded><![CDATA[<p><b>法国风暴导致55万户家庭断电并扰乱出行</b></p><p>French Storm Cuts Power to 550,000 Homes, Disrupts Travel</p>]]></content:encoded>
 </item>
 <item>
 <title>JetBlue Aircraft’s Nose Gear Collapses on Landing in Florida</title>
@@ -4797,14 +4805,6 @@
 <guid isPermaLink="true">https://www.bloomberg.com/opinion/articles/2026-12-29/property-rights-are-less-secure-than-liberal-democracies-claim</guid>
 <pubDate>Tue, 29 Dec 2026 12:30:02 GMT</pubDate>
 <content:encoded><![CDATA[<p><b>产权并不像自由民主国家声称的那样安全</b></p><p>Property Rights Are Less Secure Than Liberal Democracies Claim</p>]]></content:encoded>
-</item>
-<item>
-<title>Hasina’s Return Bid Echoes Bangladesh’s Politics of Exile</title>
-<description>哈西娜的回归呼应了孟加拉国的流亡政治</description>
-<link>https://www.bloomberg.com/news/newsletters/2026-12-29/hasina-s-return-bid-echoes-bangladesh-s-politics-of-exile</link>
-<guid isPermaLink="true">https://www.bloomberg.com/news/newsletters/2026-12-29/hasina-s-return-bid-echoes-bangladesh-s-politics-of-exile</guid>
-<pubDate>Tue, 29 Dec 2026 12:30:02 GMT</pubDate>
-<content:encoded><![CDATA[<p><b>哈西娜的回归呼应了孟加拉国的流亡政治</b></p><p>Hasina’s Return Bid Echoes Bangladesh’s Politics of Exile</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
